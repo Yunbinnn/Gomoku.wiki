@@ -27,19 +27,7 @@ void drawInit()
 				else
 					printf("├"); // (18, 0) 좌표를 제외한 나머지 구간 (i, 0) 좌표 구간에 ├ 기호 생성 
 			}			     // else if문으로 걸러서 들어오기 때문에 (0, 0)좌표에도 ├ 기호가 생성되지 않음 
-			else if (j == MAX_MAP - 1) // 제일 오른쪽 끝 행
-			{
-				if (i == MAX_MAP - 1)
-					printf("┘"); // (18, 18) 좌표에 ┘ 기호 생성
-				else
-					printf("┤");
-			}
-			else if (i == MAX_MAP - 1)
-			{
-				printf("┴");
-			}
-			else
-				printf("┼");
+                        ... 
 		}
 		printf("\n");
 	}
@@ -47,7 +35,7 @@ void drawInit()
 	for (int i = 0; i < MAX_MAP; i++)
 	{
 		gotoxy(MAX_MAP, i);
-		printf("%d", i + 1);    // 각 바둑판 끝자락 행,열에 좌표로 시각화 시킬
+		printf("%d", i + 1);    // 각 바둑판 끝자락 행,열들의 좌표를 시각화 시킬
 		gotoxy(i, MAX_MAP);	// 문자들과 숫자들을 생성해주어 좌표 입력을 명확하게 함
 		printf("%c", i + 'A');
 	}
