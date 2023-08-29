@@ -1,6 +1,7 @@
 	
 // 2중 for문을 활용하여 2차원 배열의 맵 생성
-	for (int i = 0; i < MAX_MAP; i++)
+	
+for (int i = 0; i < MAX_MAP; i++)
 	{
 		for (int j = 0; j < MAX_MAP; j++)
 		{
