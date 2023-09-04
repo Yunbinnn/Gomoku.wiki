@@ -1,5 +1,5 @@
 ## 쌍사 규칙
-### 1) 4목 검사
+### 1. 4목 검사
 착수하였을 때 해당하는 돌 기준 8방향으로 돌을 한번씩<br/>
 두어보고, 4목이 되는지 안되는지 참과 거짓을 반환하는 함수 입니다.
 ~~~
@@ -45,7 +45,7 @@ bool cRenjuRule::IsFour(int x, int y, int nStone, int nDir)
 }
 ~~~
 
-### 2) 열린 4인지 검사
+### 2. 열린 4인지 검사
 돌이 연속으로 4개이고 끝에 돌을 놓았을 때 오목이 되면 열린 4라고 판단합니다.
 ~~~
 int cRenjuRule::IsOpenFour(int x, int y, int nStone, int nDir)
@@ -91,7 +91,7 @@ int cRenjuRule::IsOpenFour(int x, int y, int nStone, int nDir)
 	return sum;
 }
 ~~~
-### 3) 쌍사 검사
+### 3. 쌍사 검사
 IsFour 함수와 IsOpenFour 함수를 모두 사용하여<br/>
 착수하려는 위치가 쌍사 금수규칙이 적용되는 자리인지<br/>
 판단하는 함수입니다.
