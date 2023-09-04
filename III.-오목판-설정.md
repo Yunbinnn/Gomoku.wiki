@@ -1,5 +1,5 @@
 ## 오목판 그리기
-### 1) 포인터 배열에 기호들 저장 및 함수를 통한 색깔 지정
+### 1. 포인터 배열에 기호들 저장 및 함수를 통한 색깔 지정
 아래에 있는 함수 getLineNumber의 반환 값을 얻어와서<br/>
 const char* 배열의 N번째 기호를 해당하는 좌표에 출력합니다.
 ~~~
@@ -29,7 +29,7 @@ void cDraw::printData(int& x, int& y, int type)
 }
 ~~~
 
-### 2) printData의 매개변수 x, y 값을 똑같이 받아옴
+### 2. printData의 매개변수 x, y 값을 똑같이 받아옴
 printData 함수의 x, y 값을 받아와서 x, y 좌표를 조건문에 대입하여<br/> 
 특정 좌표마다 printData의 const char* 배열의 N번째 기호를 출력하기 위한<br/>
 숫자를 반환하여 오목판이 완성되게 됩니다.
@@ -68,7 +68,7 @@ int cDraw::getLineNumber(int x, int y)
 // 가로와 세로줄의 좌표를 숫자와 알파벳으로 표시한다.
 void cDraw::printNum() {}
 ~~~
-### 3) 싱글톤 패턴으로 인스턴스 된 pDraw 사용
+### 3. 싱글톤 패턴으로 인스턴스 된 pDraw 사용
 ~~~
 // 오목판을 그린다.
 void cGomoku::drawBoard()
