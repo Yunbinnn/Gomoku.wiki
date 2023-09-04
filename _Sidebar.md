@@ -1,1 +1,1 @@
-a
+https://github.com/Yunbinnn/Gomoku/wiki/06-%E2%80%90-1.-%EB%A0%8C%EC%A3%BC%EB%A3%B0-44#1-4%EB%AA%A9-%EA%B2%80%EC%82%AC
