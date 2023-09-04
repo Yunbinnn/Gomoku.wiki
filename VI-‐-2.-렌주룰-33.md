@@ -1,5 +1,5 @@
 ## 쌍삼 규칙
-### 1) 열린 3검사
+### 1. 열린 3검사
 ~~~
 bool cRenjuRule::IsOpenThree(int x, int y, int nStone, int nDir)
 {
@@ -30,7 +30,7 @@ bool cRenjuRule::IsOpenThree(int x, int y, int nStone, int nDir)
 	return false;
 }
 ~~~
-### 2) 쌍삼 검사
+### 2. 쌍삼 검사
 ~~~
 // 쌍삼 규칙 체크
 bool cRenjuRule::IsDoubleThree(int x, int y, int nStone)
