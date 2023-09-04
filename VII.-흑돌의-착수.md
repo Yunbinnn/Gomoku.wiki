@@ -34,7 +34,7 @@ int cGomoku::placement(int ax, int ay, int nStone)
 }
 ~~~
 ~~~
-// cBlackStone클래스의 흑돌의 렌주룰규칙 반영을 위한 착수 함수
+// cBlackStone클래스의 흑돌의 렌주룰 규칙 반영을 위한 착수 함수
 int cBlackStone::placement(int ax, int ay, int nStone)
 {
 	setXY(ax, ay);
